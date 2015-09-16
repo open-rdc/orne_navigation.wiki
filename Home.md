@@ -1,3 +1,3 @@
 Welcome to the orne_navigation wiki!
 
-[[運用マニュアル]]
+[[YVT-X002の運用]]
