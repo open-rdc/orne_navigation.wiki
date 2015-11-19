@@ -1,8 +1,8 @@
 1. [hokuyo3dパッケージ](https://github.com/at-wat/hokuyo3d)をクローンしてビルドする
 2. YVT-X002のRJ45コネクタをPCに接続する
-3. ネットワークの設定→Wired→🔧ボタン→IPv4
- * AddressをManualに
- * Adressは初期設定では192.168.0.100
+3. すべての設定→ネットワーク設定→有線→オプション→IPv4設定
+ * 方式を手動に
+ * 手動は初期設定では192.168.0.100（もしかしたら192.168.0.10）
 4. YVT-X002に電源を投入する
  * 電源ピンはxxが+，xxが-（あとで追記）
  * 電源電圧は10～30VDC,8.4W(12V 700mA,24V 350mA)([YVT-X002商品ページより](http://www.hokuyo-aut.co.jp/search/single.php?serial=150))
