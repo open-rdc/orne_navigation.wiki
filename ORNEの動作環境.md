@@ -13,11 +13,7 @@ $ wstool up
 $ rm -r icart_mini
 $ git clone https://github.com/DaikiMaekawa/fulanghua_navigation.git
 $ git clone https://github.com/open-rdc/orne_navigation.git
-$ cd icart
-$ rosdep install --from-paths . --ignore-src --rosdistro $ROS_DISTRO -y
-$ cd ..
-$ cd fulanghua_navigation
-$ rosdep install --from-paths . --ignore-src --rosdistro $ROS_DISTRO -y
-$ cd ..
 $ catkin build
+エラーが出たら依存関係を解消
+$ rosdep install --from-paths . --ignore-src --rosdistro $ROS_DISTRO -y
 ```
