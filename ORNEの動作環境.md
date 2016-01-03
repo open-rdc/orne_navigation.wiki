@@ -9,6 +9,10 @@ $ wstool merge icart_mini/icart_mini.install
 $ wstool up
 $ git clone https://github.com/DaikiMaekawa/ypspur.git
 $ git clone https://github.com/DaikiMaekawa/fulanghua_navigation.git
+$ cd icart
+$ rosdep install --from-paths . --ignore-src --rosdistro $ROS_DISTRO -y
+$ cd ..
+$ cd fulanghua_navigation
 $ rosdep install --from-paths . --ignore-src --rosdistro $ROS_DISTRO -y
 $ cd ..
 $ catkin build
