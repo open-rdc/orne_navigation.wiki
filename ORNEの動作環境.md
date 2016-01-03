@@ -6,7 +6,8 @@ $ mkdir -p catkin_ws/src
 $ cd catkin_ws/src
 $ git clone https://github.com/open-rdc/icart
 $ wstool init
-$ wstool merge icart_mini/icart_mini.install
+$ wstool merge icart/icart_mini.install
+icart消す
 $ wstool up
 $ git clone https://github.com/DaikiMaekawa/ypspur.git
 $ git clone https://github.com/DaikiMaekawa/fulanghua_navigation.git
