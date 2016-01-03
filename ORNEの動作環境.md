@@ -1,0 +1,15 @@
+環境構築
+---
+```
+$ sudo apt-get install python-catkin-tools
+$ cd catkin_ws/src
+$ git clone https://github.com/open-rdc/icart
+$ wstool init
+$ wstool merge icart_mini/icart_mini.install
+$ wstool up
+$ git clone https://github.com/DaikiMaekawa/ypspur.git
+$ git clone https://github.com/DaikiMaekawa/fulanghua_navigation.git
+$ rosdep install --from-paths . --ignore-src --rosdistro $ROS_DISTRO -y
+$ cd ..
+$ catkin build
+```
