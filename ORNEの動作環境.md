@@ -2,6 +2,7 @@
 ---
 ```
 $ sudo apt-get install python-catkin-tools
+$ mkdir -p catkin_ws/src
 $ cd catkin_ws/src
 $ git clone https://github.com/open-rdc/icart
 $ wstool init
