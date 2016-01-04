@@ -1,19 +1,39 @@
 環境構築
 ---
-```
+python-catkin-toolsの用意
+```sh
+$ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -sc` main" > /etc/apt/sources.list.d/ros-latest.list'
+$ wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
+$ sudo apt-get update
 $ sudo apt-get install python-catkin-tools
+```
+Workspaceの用意
+```
 $ mkdir -p catkin_ws/src
 $ cd catkin_ws/src
+$ catkin_init_workspace
+$ catkin_build
+```
+YPSPurの用意
+```
+$ cd ~/catkin_ws/src
 $ git clone https://github.com/DaikiMaekawa/ypspur.git
 $ catkin build
-$ git clone https://github.com/open-rdc/icart
+```
+
+orne_navigationの用意
+```
+$ git clone https://github.com/open-rdc/orne_navigation
 $ wstool init
-$ wstool merge icart/icart_mini.install
+$ wstool merge orne_navigation/orne_pkgs.install
 $ wstool up
-$ rm -r icart_mini
-$ git clone https://github.com/DaikiMaekawa/fulanghua_navigation.git
-$ git clone https://github.com/open-rdc/orne_navigation.git
-$ catkin build
-エラーが出たら依存関係を解消
+```
+ここでできたicart_mini, fulanghua_navigation, orne_navigationの3つのディレクトリで以下のコマンドを実行して依存関係を解決してください．
+```
 $ rosdep install --from-paths . --ignore-src --rosdistro $ROS_DISTRO -y
+```
+
+準備完了です．ビルドしましょう．
+```
+$ catkin build
 ```
