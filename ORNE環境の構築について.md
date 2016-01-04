@@ -14,7 +14,7 @@ $ cd catkin_ws/src
 $ catkin_init_workspace
 $ catkin_build
 ```
-YPSPurの用意
+YPSpurの用意
 ```
 $ cd ~/catkin_ws/src
 $ git clone https://github.com/DaikiMaekawa/ypspur.git
@@ -36,4 +36,9 @@ $ rosdep install --from-paths . --ignore-src --rosdistro $ROS_DISTRO -y
 準備完了です．ビルドしましょう．
 ```
 $ catkin build
+```
+
+最後に
+```
+$ echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
 ```
