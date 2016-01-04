@@ -1,5 +1,7 @@
 環境構築
 ---
+Ubuntu14.04上にROSのセットアップがすでになされている環境を対象にORNEの環境構築について解説します
+
 python-catkin-toolsの用意
 ```sh
 $ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -sc` main" > /etc/apt/sources.list.d/ros-latest.list'
