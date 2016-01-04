@@ -1,3 +1,13 @@
+# シミュレータ動作手順
+
+Gazeboの起動
+```
+$ roslaunch orne_bringup orne_alpha_sim.launch
+```
+以降ナビゲーション周辺については以下実機の2.以降を参照してください．
+
+# 実機動作手順
+
 * paramをコピーする(一回実行すればOK)
  ```
  $ ./orne_setup/scripts/create_robot_params
