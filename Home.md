@@ -6,4 +6,4 @@ Welcome to the orne_navigation wiki!
 
 [[ORNE環境の整備について]]
 
-[[ORNE環境動作手順]]
+[[ORNE環境動作の手順]]
