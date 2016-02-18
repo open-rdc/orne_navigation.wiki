@@ -14,7 +14,7 @@ Workspaceの用意
 $ mkdir -p catkin_ws/src
 $ cd catkin_ws/src
 $ catkin_init_workspace
-$ catkin_build
+$ catkin build
 ```
 YPSpurの用意
 ```
