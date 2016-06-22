@@ -4,6 +4,12 @@ Gazeboの起動
 ```
 $ roslaunch orne_bringup orne_alpha_sim.launch
 ```
+
+ORNE-beta(icart-middle)の場合
+```
+$ roslaunch orne_bringup orne_beta_sim.launch
+```
+
 以降ナビゲーション周辺については以下実機の2.以降を参照してください．
 
 # 実機動作手順
