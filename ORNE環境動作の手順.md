@@ -5,7 +5,7 @@ Gazeboの起動
 $ roslaunch orne_bringup orne_alpha_sim.launch
 ```
 
-ORNE-beta(icart-middle)の場合
+* beta(icart-middle)
 ```
 $ roslaunch orne_bringup orne_beta_sim.launch
 ```
@@ -51,10 +51,16 @@ $ roslaunch orne_bringup orne_beta_sim.launch
 
  * 自律走行
    * ナビゲーション
-    ```
-    $ roslaunch orne_navigation_executor play_waypoints_nav.launch map_file:=フルパスでmapのyamlファイルを指定
-    ```
-    * 開始コマンド
+     * alpha
+       ```
+       $ roslaunch orne_navigation_executor play_waypoints_nav.launch map_file:=フルパスでmapのyamlファイルを指定
+       ```
+
+     * beta
+       ```
+       $ roslaunch orne_navigation_executor play_waypoints_nav_beta.launch map_file:=フルパスでmapのyamlファイルを指定
+
+  * 開始コマンド
      ```
      $ rostopic pub -1 /syscommand std_msgs/String "start"
      ```
