@@ -41,9 +41,9 @@ $ roslaunch orne_bringup orne_beta_sim.launch
 
  * 作った地図にwaypointsを置く
    * ジョイスティック
-    ```
-    $ roslaunch orne_navigation_executor record_waypoints_joy.launch map_file:=フルパスでmapのyamlファイルを指定
-    ```
+     ```
+     $ roslaunch orne_navigation_executor record_waypoints_joy.launch map_file:=フルパスでmapのyamlファイルを指定
+     ```
     * rviz
      ```
      $ roslaunch orne_navigation_executor record_waypoints_viz.launch map_file:=フルパスでmapのyamlファイルを指定
@@ -55,6 +55,7 @@ $ roslaunch orne_bringup orne_beta_sim.launch
        ```
        $ roslaunch orne_navigation_executor play_waypoints_nav.launch map_file:=フルパスでmapのyamlファイルを指定
        ```
+
      * beta
        ```
        $ roslaunch orne_navigation_executor play_waypoints_nav_beta.launch map_file:=フルパスでmapのyamlファイルを指定
