@@ -53,9 +53,9 @@ $ roslaunch orne_bringup orne_beta_sim.launch
  * 自律走行
    * ナビゲーション
 
-      ```
-      $ roslaunch orne_navigation_executor play_waypoints_nav_{alpha|beta}.launch map_file:=フルパスでmapのyamlファイルを指定
-      ```
+     ```
+     $ roslaunch orne_navigation_executor play_waypoints_nav_{alpha|beta}.launch map_file:=フルパスでmapのyamlファイルを指定
+     ```
 
   * 開始コマンド
      ```
