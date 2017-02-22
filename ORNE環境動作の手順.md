@@ -14,9 +14,10 @@ $ roslaunch orne_bringup orne_beta_sim.launch
 
 # 実機動作手順
 
-* paramをコピーする(一回実行すればOK)
+* param・rulesをコピーする(一回実行すればOK)
  ```
- $ ./orne_setup/scripts/create_robot_params
+ $ rosrun orne_setup create_robot_params
+ $ rosrun orne_setup create_udev_rules
  ```
 
 1. ドライブの起動
@@ -42,7 +43,7 @@ $ roslaunch orne_bringup orne_beta_sim.launch
  * 作った地図にwaypointsを置く
    * ジョイスティック
     ```
-    $ roslaunch orne_navigation_executor record_waypoints_joy.launch map_file:=フルパスでmapのyamlファイルを指定
+    $ roslaunch orne_navigation_executor record_waypoints_joy_{alpha|beta}.launch map_file:=フルパスでmapのyamlファイルを指定
     ```
     * rviz
      ```
@@ -51,14 +52,10 @@ $ roslaunch orne_bringup orne_beta_sim.launch
 
  * 自律走行
    * ナビゲーション
-     * alpha
+
       ```
-      $ roslaunch orne_navigation_executor play_waypoints_nav.launch map_file:=フルパスでmapのyamlファイルを指定
+      $ roslaunch orne_navigation_executor play_waypoints_nav_{alpha|beta}.launch map_file:=フルパスでmapのyamlファイルを指定
       ```
-       * beta
-        ```
-        $ roslaunch orne_navigation_executor play_waypoints_nav_beta.launch map_file:=フルパスでmapのyamlファイルを指定
-        ```
 
   * 開始コマンド
      ```
