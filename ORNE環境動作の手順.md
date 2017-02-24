@@ -52,7 +52,8 @@ $ roslaunch orne_bringup orne_beta_sim.launch
 
  * コストマップ
 
-　　waypointsを置いた地図の名前のyamlファイルをコピーし、コピーしたファイルの名前に_for_costmapを追加する
+　　waypointsを置いた地図の名前のyamlファイルをコピーし、コピーしたファイルの名前に
+　　_for_costmapを追加する
 
  * 自律走行
    * ナビゲーション
