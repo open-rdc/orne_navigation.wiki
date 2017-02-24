@@ -50,12 +50,15 @@ $ roslaunch orne_bringup orne_beta_sim.launch
      $ roslaunch orne_navigation_executor record_waypoints_viz.launch map_file:=フルパスでmapのyamlファイルを指定
      ```
 
+ * コストマップ
+waypointsを置いた地図の名前のyamlファイルをコピーし、コピーしたファイルの名前に_for_costmapを追加する
+
  * 自律走行
    * ナビゲーション
 
-     ```
-     $ roslaunch orne_navigation_executor play_waypoints_nav_{alpha|beta}.launch map_file:=フルパスでmapのyamlファイルを指定
-     ```
+    ```
+    $ roslaunch orne_navigation_executor play_waypoints_nav_{alpha|beta}.launch map_file:=フルパスでmapのyamlファイルを指定
+    ```
 
   * 開始コマンド
      ```
