@@ -14,13 +14,13 @@ Workspaceの用意
 $ mkdir -p catkin_ws/src
 $ cd catkin_ws/src
 $ catkin_init_workspace
+$ cd ../
 $ catkin build
 ```
 YPSpurの用意
 ```
 $ cd ~/catkin_ws/src
 $ git clone https://github.com/DaikiMaekawa/ypspur.git
-$ catkin build
 ```
 
 orne_navigationの用意
@@ -30,8 +30,9 @@ $ wstool init
 $ wstool merge orne_navigation/orne_pkgs.install
 $ wstool up
 ```
-ここでできたicart_mini, fulanghua_navigation, orne_navigationの3つのディレクトリで以下のコマンドを実行して依存関係を解決してください．
+ここまできたら，src内で以下のコマンドを実行して依存関係を解決して解決してください
 ```
+$ cd ~/catkin_ws/src
 $ rosdep install --from-paths . --ignore-src --rosdistro $ROS_DISTRO -y
 ```
 
