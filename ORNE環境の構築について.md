@@ -1,6 +1,6 @@
 環境構築
 ---
-Ubuntu14.04上にROSのセットアップがすでになされている環境を対象にORNEの環境構築について解説します
+Ubuntu16.04上にROSのセットアップがすでになされている環境を対象にORNEの環境構築について解説します
 
 python-catkin-toolsの用意
 ```sh
@@ -40,6 +40,14 @@ $ rosdep install --from-paths . --ignore-src --rosdistro $ROS_DISTRO -y
 ```
 $ catkin build
 ```
+
+### ビルド時にypspur.hが見つからないと出た場合  
+icrt_mini_driverにあるCMakeList.txtの24行目を  
+find_pacage(YPSpur)をfind_pacage(ypspur)，  
+またはfind_pacage(ypspur)をfind_pacage(YPSpur)  
+に変更し何回かビルドすると治ります.
+
+
 
 最後に
 ```
