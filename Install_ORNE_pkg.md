@@ -1,16 +1,16 @@
-# How to install ORNE package
+# How to install the ORNE package
 
-We explain installing ORNE pakage
-to Ubuntu 16.04 that set up ROS.
+We will explain how to install the ORNE package
+onto Ubuntu 16.04, which has ROS installed.
 
-## 1.Install pytyon-catkin-tools
+## 1.Install python-catkin-tools
 ```sh
 $ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -sc` main" > /etc/apt/sources.list.d/ros-latest.list'
 $ wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
 $ sudo apt-get update
 $ sudo apt-get install python-catkin-tools
 ```
-## 2.Set up workspace
+## 2.Set workspace
 ```
 $ mkdir -p catkin_ws/src
 $ cd catkin_ws/src
@@ -32,18 +32,18 @@ $ wstool merge orne_navigation/orne_pkgs.install
 $ wstool up
 ```
 
-After that, execute these command to solve makedependency.
+After that, execute these command to solve make-dependency.
 ```
 $ cd ~/catkin_ws/src
 $ rosdep install --from-paths . --ignore-src --rosdistro $ROS_DISTRO -y
 ```
 
-Setting up is over. Let's build
+Setting up is finished. Let's build
 ```
 $ catkin build
 ```
 
-### When it comes out with "not find ypspur.h"
+### When it exports "not find ypspur.h"
 Change CMakeList.txt line 24 in icart_mini_driver to execute these and
 rebuild
 ```
@@ -52,7 +52,7 @@ or
 fing_pacage(ypspur)->fing_pacage(YPSpur)
 ```
 
-At last
+Finally,
 ```
 $ echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
 ```
