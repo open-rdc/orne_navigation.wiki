@@ -25,6 +25,10 @@ $ git clone https://github.com/DaikiMaekawa/ypspur.git
 ```
 
 ## 4.Install orne_navigation
+Make sure you are in the below directory.
+```
+{PATH_TO_CATKIN}/{CATKIN_WORKSPACE}/src
+```
 ```
 $ git clone https://github.com/open-rdc/orne_navigation
 $ wstool init
