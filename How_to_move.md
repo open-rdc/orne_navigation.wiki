@@ -10,12 +10,12 @@ $ rosrun orne_setup create_udev_rules
 1. Start up a simulated or real robot
   * Start up a simulated robot
     ```
-    $ roslaunch orne_bringup orne_{alpha | beta}_sim.launch
+    $ roslaunch orne_bringup orne_{alpha/beta}_sim.launch
     ```
 
   * Start up a real robot
     ```
-    $ roslaunch orne_bringup orne_{alpha | beta}.launch
+    $ roslaunch orne_bringup orne_{alpha/beta}.launch
     ```
 
 2. Execute the following, depending on usage
@@ -42,7 +42,7 @@ $ rosrun orne_setup create_udev_rules
     During running, waypoints are recorded by pressing 1(□) button of the joy stick. When you put 2D_Nav_Goal at the goal point in rviz,
     waypoints will be saved.
     ```
-    $ roslaunch orne_navigation_executor record_waypoints_joy_{alpha | beta}.launch map_file:=file_name
+    $ roslaunch orne_navigation_executor record_waypoints_joy_{alpha/beta}.launch map_file:=file_name
     ```
     Note:
       * Filenames must be specified in the full path.
@@ -52,16 +52,16 @@ $ rosrun orne_setup create_udev_rules
     If you want to start automated navigation via waypoints, click "StartWaypointsNavigation" button on Rviz
     * Waypoints navigation
     ```
-    $ roslaunch orne_navigation_executor play_waypoints_nav_{alpha | beta}.launch
+    $ roslaunch orne_navigation_executor play_waypoints_nav_{alpha/beta}.launch
     ```
 
     * waypoints navigation with an optional map file
     ```
-    $ roslaunch orne_navigation_executor play_waypoints_nav_{alpha | beta}.launch map_file:=file_name
+    $ roslaunch orne_navigation_executor play_waypoints_nav_{alpha/beta}.launch map_file:=file_name
     ```
 
     * waypoints navigation with an optional waypoints file
     ```
-    $ roslaunch orne_navigation_executor play_waypoints_nav_{alpha | beta}.launch waypoints_file:=waypoints_name
+    $ roslaunch orne_navigation_executor play_waypoints_nav_{alpha/beta}.launch waypoints_file:=waypoints_name
     ```
     Note : map_file and waypoints_file must be specified in the full path.
