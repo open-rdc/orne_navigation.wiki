@@ -54,7 +54,8 @@ find_pacage(YPSpur)をfind_pacage(ypspur)，
 $ echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
 ```
 
-参考までにROS kinetic用のorne環境をインストールスクリプト
+
+### 環境構築およびビルド用スクリプト
 
 ```
 #!/bin/bash
