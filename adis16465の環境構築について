@@ -1,0 +1,32 @@
+# adis16465の環境構築＆動作手順について
+
+## 環境構築
+1. アナログデバイスさんが[提供しているROSパッケージ](https://github.com/tork-a/adi_driver)をクローン
+2. USB-ISS-SV USB I2C・SPI・UART変換器をPCをIMUに接続する
+3. 以下のコマンドを行うと、　imu16465と表示されます
+```
+    $ ls  /dev/sensors
+```
+
+4. adi_driverのsrcに移動
+```
+    $ cd catkin_ws/src/adi_driver/src
+```
+
+5. IMUの感度を変更するため、adis16470.cppの361, 362行目を以下のものに変更
+```
+    gyro[i] = ((int32_t(gyro_out[i]) << 16) + int32_t(gyro_low[i])) * M_PI / 180.0 / 2621440.0;
+    accl[i] = ((int32_t(accl_out[i]) << 16) + int32_t(accl_low[i])) * 9.8 / 262144000;
+```
+
+6. ビルドする
+```
+    $ catkin build adi_draiver
+```
+
+
+## adis16465の動作チェック
+rviz上で動作チェック
+```
+    $ roslaunch adi_driver adis16470.launch with_rviz:=true
+```
