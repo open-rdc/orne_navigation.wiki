@@ -11,7 +11,7 @@ $ sudo apt-get install python-catkin-tools
 ```
 velodyneパッケージのインストール
 ```
-sudo apt-get install ros-VERSION-velodyne
+$ sudo apt-get install ros-VERSION-velodyne
 ```
 
 Workspaceの用意
