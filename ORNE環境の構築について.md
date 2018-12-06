@@ -9,6 +9,11 @@ $ wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
 $ sudo apt-get update
 $ sudo apt-get install python-catkin-tools
 ```
+velodyneパッケージのインストール
+```
+sudo apt-get install ros-VERSION-velodyne
+```
+
 Workspaceの用意
 ```
 $ mkdir -p catkin_ws/src
