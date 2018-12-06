@@ -13,7 +13,7 @@ $ roslaunch orne_bringup orne_beta_sim.launch
 以降ナビゲーション周辺については以下実機の2.以降を参照してください．
 
 # 実機動作手順
-* velodyneの設定を![このページ](https://github.com/open-rdc/orne_navigation/wiki/VLP16%E3%81%AE%E9%81%8B%E7%94%A8)を参考に行う
+* velodyneの設定を[このページ](https://github.com/open-rdc/orne_navigation/wiki/VLP16%E3%81%AE%E9%81%8B%E7%94%A8)を参考に行う
 
 * param・rulesをコピーする(一回実行すればOK)
  ```
