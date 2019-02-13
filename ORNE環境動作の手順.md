@@ -6,8 +6,14 @@ $ roslaunch orne_bringup orne_alpha_sim.launch
 ```
 
 * beta(icart-middle)
+- 前方のURGのみを使う場合
 ```
 $ roslaunch orne_bringup orne_beta_sim.launch
+```
+- 前方、後方のURGを使う場合
+```
+$ roslaunch orne_bringup orne_beta_2urg_sim.launch
+$ roslaunch orne_bringup laserscan_multi_merger.launch
 ```
 
 以降ナビゲーション周辺については以下実機の2.以降を参照してください．
@@ -27,8 +33,14 @@ $ roslaunch orne_bringup orne_beta_sim.launch
   $ roslaunch orne_bringup orne_alpha.launch
   ```
  * beta
+  - 前方のURGのみ使う場合
   ```
   $ roslaunch orne_bringup orne_beta.launch
+  ```
+  - 前方、後方のURGを使う場合
+  ```
+  $ roslaunch orne_bringup orne_beta_2urg.launch
+  $ roslaunch orne_bringup laserscan_multi_merger.launch
   ```
 2. 用途に合わせて
  * 地図の作成
