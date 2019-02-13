@@ -5,7 +5,7 @@ Gazeboの起動
 $ roslaunch orne_bringup orne_alpha_sim.launch
 ```
 
-* beta(icart-middle)
+* beta(icart-middle)  
 前方のURGのみを使う場合
 ```
 $ roslaunch orne_bringup orne_beta_sim.launch
@@ -33,7 +33,7 @@ $ roslaunch orne_bringup laserscan_multi_merger.launch
   ```
   $ roslaunch orne_bringup orne_alpha.launch
   ```
- * beta
+ * beta  
 前方のURGのみ使う場合
   ```
   $ roslaunch orne_bringup orne_beta.launch
