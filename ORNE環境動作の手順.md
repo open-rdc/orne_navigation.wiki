@@ -33,11 +33,11 @@ $ roslaunch orne_bringup laserscan_multi_merger.launch
   $ roslaunch orne_bringup orne_alpha.launch
   ```
  * beta
-  - 前方のURGのみ使う場合
+    - 前方のURGのみ使う場合
   ```
   $ roslaunch orne_bringup orne_beta.launch
   ```
-  - 前方、後方のURGを使う場合
+    - 前方、後方のURGを使う場合
   ```
   $ roslaunch orne_bringup orne_beta_2urg.launch
   $ roslaunch orne_bringup laserscan_multi_merger.launch
