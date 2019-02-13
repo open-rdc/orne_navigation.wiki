@@ -6,11 +6,12 @@ $ roslaunch orne_bringup orne_alpha_sim.launch
 ```
 
 * beta(icart-middle)
-- 前方のURGのみを使う場合
+  * 前方のURGのみを使う場合
 ```
 $ roslaunch orne_bringup orne_beta_sim.launch
 ```
-- 前方、後方のURGを使う場合
+
+ - 前方、後方のURGを使う場合
 ```
 $ roslaunch orne_bringup orne_beta_2urg_sim.launch
 $ roslaunch orne_bringup laserscan_multi_merger.launch
