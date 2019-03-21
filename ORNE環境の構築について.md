@@ -15,7 +15,7 @@ $ sudo apt-get install ros-kinetic-velodyne
 ```
 pclのインストール（フルバージョンでインストールした場合は導入されていると思いますが念のためインストール）
 ```
-sudo apt-get install ros-kinetic-perception-pcl
+$ sudo apt-get install ros-kinetic-perception-pcl
 ```
 
 Workspaceの用意

@@ -83,3 +83,6 @@ $ roslaunch orne_bringup laserscan_multi_merger.launch
     ```
     $ rostopic pub -1 /syscommand std_msgs/String "start"
     ```
+
+### 注意点
+ここでのmap_fileは.bagを"**含みません**"
