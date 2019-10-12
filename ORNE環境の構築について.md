@@ -39,7 +39,7 @@ $ wstool init
 $ wstool merge orne_navigation/orne_pkgs.install
 $ wstool up
 ```
-ここまできたら，src内で以下のコマンドを実行して依存関係を解決して解決してください
+ここまできたら，src内で以下のコマンドを実行して依存関係を解決してください
 ```
 $ cd ~/catkin_ws/src
 $ rosdep install --from-paths . --ignore-src --rosdistro $ROS_DISTRO -y
