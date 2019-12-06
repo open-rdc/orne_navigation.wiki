@@ -9,3 +9,10 @@ Welcome to the orne_navigation wiki!
 [[YVT-X002の運用]]
 
 [[VLP16の運用]]
+
+----
+English pages
+
+[[Install_ORNE_pkg]]
+
+[[How_to_operate]]
