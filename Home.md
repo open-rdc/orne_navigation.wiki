@@ -10,6 +10,8 @@ Welcome to the orne_navigation wiki!
 
 [[VLP16の運用]]
 
+[モータ遮断回路の回路図](https://github.com/open-rdc/orne_navigation/files/3929867/orne_a_PowerToMotor.pdf)
+
 ----
 English pages
 
