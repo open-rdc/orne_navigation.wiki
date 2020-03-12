@@ -10,7 +10,9 @@ Welcome to the orne_navigation wiki!
 
 [[VLP16の運用]]
 
-[モータ遮断回路の回路図](https://github.com/open-rdc/orne_navigation/files/3929867/orne_a_PowerToMotor.pdf)
+[モータ遮断回路の回路図](https://github.com/open-rdc/orne_navigation/files/3929867/orne_a_PowerToMotor.pdf)　
+[kicadデータ ](https://github.com/open-rdc/orne_navigation/files/4322842/motor_cutoff_board_pro.zip)　
+[ガーバーデータ](https://github.com/open-rdc/orne_navigation/files/4322853/motor_cutoff_board_gerb.zip)  
 
 ----
 English pages
