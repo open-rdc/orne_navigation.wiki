@@ -1,4 +1,5 @@
 ここはOrneや開発したロボットの設計図および回路周りの仕様を記す．
 
-![Orne-αの電源とモータ遮断回路](https://github.com/open-rdc/orne_navigation/wiki/images/orne_a_PowerToMotor.pdf)
-![Orne-αの電源とモータ遮断回路](https://github.com/open-rdc/orne_navigation/files/3929867/orne_a_PowerToMotor.pdf)
+# モータ遮断回路
+![モータ遮断回路](https://user-images.githubusercontent.com/25315656/82811553-ff7aa980-9ecb-11ea-95f9-e23b771e7e07.png)
+
