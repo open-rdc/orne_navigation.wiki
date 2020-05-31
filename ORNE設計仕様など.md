@@ -8,5 +8,6 @@
 # URG用電源回路  
 ![Screenshot from 2020-06-01 01-30-59](https://user-images.githubusercontent.com/25315656/83357519-c9e02f80-a3a7-11ea-9a91-b98e22d5f4b5.png)
 * [Top-URG用電源回路.pdf](https://github.com/open-rdc/orne_navigation/files/4707979/Top-URG.pdf)
+* [DCDCのドキュメント](https://product.tdk.com/info/ja/documents/instruction_manual/ccg_apl_j.pdf)
 
 
