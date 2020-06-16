@@ -1,0 +1,15 @@
+## Install
+[本家](https://github.com/SMRT-AIST/interactive_slam#installation)に書いてある  
+ORNEのwsとディレクトリを分けても問題ない．(catkin_lego_wsを新規作成するなど)
+
+## Run
+SLAMの実行  
+*Interactive SLAMを使う場合は`odometry_saver`が必要  
+`
+$ roslaunch lego_loam run.launch
+`
+
+bagファイルの再生  
+`
+$ rosbag play --clock PATH_TO_bag
+`
