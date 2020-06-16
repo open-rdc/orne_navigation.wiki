@@ -15,4 +15,8 @@ $ rosbag play --clock PATH_TO_bag
 `
 
 ## 補足
-[interactive SLAM](https://github.com/open-rdc/orne_navigation/wiki/Interactive-SLAMの使い方)を併せて使うと良い
+### Param
+[LeGO-LOAMのparamの場所](https://github.com/RobustFieldAutonomyLab/LeGO-LOAM/blob/master/LeGO-LOAM/include/utility.h)
+
+### Interactive SLAM
+[Interactive SLAM](https://github.com/open-rdc/orne_navigation/wiki/Interactive-SLAMの使い方)を併せて使うと良い
