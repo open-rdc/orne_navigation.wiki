@@ -1,2 +1,2 @@
 - [LeGO-LOAM](https://github.com/open-rdc/orne_navigation/wiki/LeGO-LOAMの適用方法)
-- [Interactive SLAM]()
+- [Interactive SLAM](https://github.com/open-rdc/orne_navigation/wiki/Interactive-SLAMの使い方)
