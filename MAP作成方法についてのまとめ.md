@@ -4,4 +4,4 @@
 ## 使用センサー
 | Name \\ Sensor| odom | imu | velodyne_point | scan | Image |
 |      ---      |  --- | --- |       ---      |  --- |  ---  |
-|LeGO-LOAM      | <ul><li> [x] </li></ul> | <ul><li> [x] </li></ul> | <ul><li> [x] </li></ul> | <ul><li> [x] </li></ul> | <ul><li> [ ] </li></ul> |
+|LeGO-LOAM      | <ul><li> [x] </li></ul> | <ul><li> [x] </li></ul> | <ul><li> [x] </li></ul> | <ul><li> [ ] </li></ul> | <ul><li> [ ] </li></ul> |
