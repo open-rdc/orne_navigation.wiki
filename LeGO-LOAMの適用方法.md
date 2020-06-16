@@ -13,3 +13,6 @@ bagファイルの再生
 `
 $ rosbag play --clock PATH_TO_bag
 `
+
+## 補足
+[interactive SLAM](https://github.com/open-rdc/orne_navigation/wiki/Interactive-SLAMの使い方)を併せて使うと良い
