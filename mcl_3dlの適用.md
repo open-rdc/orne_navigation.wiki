@@ -1,0 +1,17 @@
+## Install & Build
+[本家](https://github.com/at-wat/mcl_3dl#install)を見てください
+ORNEのwsのsrcに入れればOK
+
+## Launch & Param
+ORNE用に準備したLaunchとParamをダウンロードします
+- orne_navigation/orne_navigation_executor/launch/3d_localization.launchに[これ](https://github.com/open-rdc/orne_navigation/blob/melodic-devel/orne_navigation_executor/launch/3d_localization.launch)をダウンロード
+
+- orne_navigation/orne_navigation_executor/param/3d_localization.yaml
+は[これ](https://github.com/open-rdc/orne_navigation/blob/melodic-devel/orne_navigation_executor/param/3d_localization.yaml)
+
+- orne_navigation_executor)/rviz_cfg/mcl_3dl.rvizはgitにpushされていないので[本家](https://github.com/at-wat/mcl_3dl/blob/master/config/mcl_3dl_demo.rviz)を参考にしてください
+
+## Run
+`
+$ roslaunch orne_navigation 3d_localization.launch
+`
