@@ -18,5 +18,7 @@ $ rosbag play --clock PATH_TO_bag
 ### Param
 [LeGO-LOAMのparamの場所](https://github.com/RobustFieldAutonomyLab/LeGO-LOAM/blob/master/LeGO-LOAM/include/utility.h)
 
+111行目，`extern const float sensorMinimumRange = 1.0;`はロボットと一緒に歩く人が映らないように調節すると良い
+
 ### Interactive SLAM
 [Interactive SLAM](https://github.com/open-rdc/orne_navigation/wiki/Interactive-SLAMの使い方)を併せて使うと良い
