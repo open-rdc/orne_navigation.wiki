@@ -27,7 +27,7 @@ $ git clone https://github.com/openspur/yp-spur.git
 $ cd ~/catkin_ws/src
 $ wget https://raw.githubusercontent.com/open-rdc/orne_navigation/melodic-devel/orne_pkgs.install
 $ wstool init
-$ wstool merge orne_navigation/orne_pkgs.install
+$ wstool merge orne_pkgs.install
 $ wstool up
 ```
 * 依存パッケージのインストール
