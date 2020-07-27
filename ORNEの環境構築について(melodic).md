@@ -4,7 +4,7 @@ Ubuntu18.04上にROSのセットアップがすでになされている環境を
 
 * ツールの用意  
 ```
-$ sudo apt update && apt install python-catkin-tools python-wstool wget
+$ sudo apt update && sudo apt install python-catkin-tools python-wstool wget
 ```
 
 * ワークスペースの用意  
