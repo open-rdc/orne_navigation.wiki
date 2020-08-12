@@ -44,6 +44,11 @@ $ roslaunch orne_bringup laserscan_multi_merger.launch
   $ roslaunch orne_bringup orne_beta_2urg.launch
   $ roslaunch orne_bringup laserscan_multi_merger.launch
 ```
+
+joy stick controller
+```  
+  $ roslaunch icart_mini_driver teleop_joy.launch
+```
 2. 用途に合わせて
  * 地図の作成
    * 地図を作る
