@@ -51,9 +51,9 @@ $ catkin build
 ```
 
 ### ビルド時にypspur.hが見つからないと出た場合  
-icrt_mini_driverにあるCMakeList.txtの24行目を  
-find_pacage(YPSpur)をfind_pacage(ypspur)，  
-またはfind_pacage(ypspur)をfind_pacage(YPSpur)  
+icart_mini_driverにあるCMakeList.txtの24行目を  
+find_package(YPSpur)をfind_package(ypspur)，  
+またはfind_package(ypspur)をfind_package(YPSpur)  
 に変更し何回かビルドすると治ります.
 
 
