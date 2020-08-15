@@ -20,5 +20,9 @@ $ rosbag play --clock PATH_TO_bag
 
 111行目，`extern const float sensorMinimumRange = 1.0;`はロボットと一緒に歩く人が映らないように調節すると良い
 
+### Save map
+catkin_ws/src/mapOptmization.cpp 730行目辺りsavePCDFileASCII関数を使う  
+第一引数がマップをセーブするための引数
+
 ### Interactive SLAM
 [Interactive SLAM](https://github.com/open-rdc/orne_navigation/wiki/Interactive-SLAMの使い方)を併せて使うと良い
