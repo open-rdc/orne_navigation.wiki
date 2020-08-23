@@ -12,9 +12,10 @@ ORNE用に準備したLaunchとParamをダウンロードします
 - orne_navigation_executor)/rviz_cfg/mcl_3dl.rvizはgitにpushされていないので[本家](https://github.com/at-wat/mcl_3dl/blob/master/config/mcl_3dl_demo.rviz)を参考にしてください
 
 ## Run
+最新版だとpcd_mapではなくmap_pcdとなっているかもしれません
 ```
 $ roslaunch orne_navigation 3d_localization.launch \
-  use_pointcloud_map:=true pcd_map:=**PATH_TO_MAP** use_cad_map:=false \
+  use_pointcloud_map:=true pcd_map:=** "FULL"_PATH_TO_MAP** use_cad_map:=false \
   use_bag_file:=true bag_file:=**PATH_TO_bag**
 ```
 
