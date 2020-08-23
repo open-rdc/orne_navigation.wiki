@@ -15,7 +15,7 @@ ORNE用に準備したLaunchとParamをダウンロードします
 最新版だとpcd_mapではなくmap_pcdとなっているかもしれません
 ```
 $ roslaunch orne_navigation 3d_localization.launch \
-  use_pointcloud_map:=true pcd_map:=** "FULL"_PATH_TO_MAP** use_cad_map:=false \
+  use_pointcloud_map:=true pcd_map:=** "FULL" _PATH_TO_MAP** use_cad_map:=false \
   use_bag_file:=true bag_file:=**PATH_TO_bag**
 ```
 
