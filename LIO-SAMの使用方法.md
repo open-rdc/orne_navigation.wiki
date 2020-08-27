@@ -52,3 +52,6 @@ savePCDDirectory: "/Downloads/LOAM/"        # in your home folder, starts and en
 * ロボットをジョイコンで操縦してbagファイルを取得していると、操縦者が地図に反映されてしまうため、フィルタリングを行ったほうが良いです。その一つとして,[ros-drivers/velodyne](https://github.com/ros-drivers/velodyne)には一定距離以内にある点群を除去することができます。  
 `roslaunch velodyne_pointcloud VLP16_points.launch min_range:=1.0 #1mの範囲の点群を除去する`  
 * 地図は[CloudCompare](https://www.danielgm.net/cc/)を用いて可視化や編集をすることができます。  
+
+## テスト動画  
+* [つくばチャレンジ2019課題コース（確認走行エリア~横断歩道前まで）](https://www.youtube.com/watch?v=SsVO2ddToX8)
