@@ -68,8 +68,12 @@ joy stick controller
     * rviz
      ```
      $ roslaunch orne_navigation_executor record_waypoints_viz.launch map_file:=フルパスでmapのyamlファイルを指定
-     ```
-
+     ```  
+    * rviz上で編集
+    ```
+    #ドラッグして移動，右クリックでwaypointの追加と削除ができます．
+    $ roslaunch orne_waypoints_editor edit_waypoints_viz.launch map_file:={mapファイル名} waypoints_file:={waypointsファイル名}.yaml
+    ```
  * コストマップ
    	自律移動時のコストマップの作成を行います。  
 	　{作成したファイル}_for_costmap.yamlを追加する
