@@ -19,6 +19,10 @@ sudo apt-get install libpcap-dev
 catkin build rfans_driver
 source ~/catkin_ws/devel/setup.bash
 ```
+# ハードウェアのセットアップ
+* 12Vの電源を用意してスイッチをONにします．
+* **電源をONにしても無音で，ドライバを立ち上げた際にLiDARが起動します**．
+* スイッチをONにした状態でEhterケーブルを接続すると有線接続が行われると思います．
 
 # IPの固定
 * 有線接続のIPを手動にして192.168.0.xの範囲で固定してください．例えば，Ubuntu18.04のGUI環境でやると以下のようになります．
@@ -31,7 +35,7 @@ roslaunch rfans_driver node_manager.launch
 # 動作確認
 * rostopicコマンドで点群データがサブスクライブされているかどうか確認
 ```
-rostopic echo /rfans_driver/points
+rostopic echo /rfans_driver/rfans_points
 ```
 * rvizで点群を可視化するためにはglobal_frameを**world**に設定して，addボタンを押して追加すると見ることができます．
 ![Screenshot from 2020-08-12 15-42-24](https://user-images.githubusercontent.com/25315656/89984023-a85ac880-dcb3-11ea-86d1-8d4ed3ba3aff.png)
