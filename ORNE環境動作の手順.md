@@ -82,7 +82,7 @@ joy stick controller
    * ナビゲーション
 
     ```
-    $ roslaunch orne_navigation_executor play_waypoints_nav_{alpha/beta}.launch map_file:=フルパスでmapのyamlファイルを指定
+    $ roslaunch orne_navigation_executor play_waypoints_nav_{alpha/beta}.launch map_file:={フルパスでmapのyamlファイルを指定※拡張子なし}waypoints_file:={フルパスでwaypointsのyamlファイルを指定※拡張子あり}
     ```
 
   * 自律移動の開始
