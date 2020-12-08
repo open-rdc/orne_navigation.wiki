@@ -28,6 +28,13 @@ $ roslaunch orne_bringup laserscan_multi_merger.launch
  $ rosrun orne_setup create_udev_rules
  ```
 
+* 動作確認
+```
+$ ls /dev/sensors
+```
+このコマンドを実行すると，`icart-mini`や，`hokuyo_Hxxxxxxx`等のデバイスが認識されていることがわかるはずです．
+何も表示されない（デバイスが認識されていない）場合，USBケーブルが接続されているか，電源が入っているか等を確認してください．
+
 1. ドライブの起動
  * alpha
   ```
