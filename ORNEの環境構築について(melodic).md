@@ -16,12 +16,6 @@ $ cd ../
 $ catkin build
 ```
 
-* YPSpurの用意  
-```
-$ cd ~/catkin_ws/src
-$ git clone https://github.com/openspur/yp-spur.git
-```
-
 * orne_navigationの用意
 ```
 $ cd ~/catkin_ws/src
