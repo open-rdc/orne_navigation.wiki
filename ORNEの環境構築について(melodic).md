@@ -9,8 +9,8 @@ $ sudo apt update && sudo apt install python-catkin-tools python-wstool wget
 
 * ワークスペースの用意  
 ```
-$ mkdir -p catkin_ws/src
-$ cd catkin_ws/src
+$ mkdir -p ~/catkin_ws/src
+$ cd ~/catkin_ws/src
 $ catkin_init_workspace
 $ cd ../
 $ catkin build
