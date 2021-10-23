@@ -54,6 +54,6 @@ position_covariance_typeの部分はRTK測位時の測位解となっていま�
 - 2: float解
 - 1: 単独測位解
 # RTK測位について
-* ZED-F9Pを用いたRTK測位
+* ZED-F9Pを用いたRTK測位  
 [Utilize-RTK-GNSS-mobile-stations-with-ROS](https://github.com/open-rdc/orne-box/wiki/Utilize-RTK-GNSS-mobile-stations-with-ROS)  
 こちらにUblox社製のGNSS受信モジュール,ZED-F9Pを用いたRTK-GNSSについて紹介，説明をしています．
